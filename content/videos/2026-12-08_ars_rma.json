@@ -1,0 +1,173 @@
+{
+  "kicker": "UEFA Champions League · Matchday 6",
+  "summary": "Arsenal have drawn five in a row. Real Madrid are the only team with a perfect Champions League record, at the Emirates on Matchday 6.",
+  "when": "Wed Dec 9 · 12:00 PM PT",
+  "kickoff": "Wed Dec 9, 2026, 12:00 PM PT (8 PM GMT, 9:00 PM CET)",
+  "venue": "Emirates Stadium, London",
+  "lockedNote": "Key numbers locked Dec 8, 2026. Team news can change before kickoff.",
+  "signoff": "Does the draw streak end, or does Madrid stay perfect? Drop your score prediction in the comments.",
+  "stats": [
+    {
+      "value": "5",
+      "label": "Draws in a row",
+      "detail": "Arsenal's last five in all competitions: Newcastle 2-2 (Nov 21), Dortmund 1-1 (Nov 24, Champions League), Man City 2-2 (Nov 29), Brentford 1-1 (Dec 2), Tottenham 1-1 (Dec 6).",
+      "source": "ESPN"
+    },
+    {
+      "value": "15",
+      "label": "Points from a perfect 5",
+      "detail": "Real Madrid are 1st after Matchday 5: 5-0-0, 18 goals scored, 8 conceded, 15 points. The only team with five wins. Arsenal are 7th on 11 points (W3 D2).",
+      "source": "ESPN"
+    },
+    {
+      "value": "4",
+      "label": "Goals conceded, fewest of 36",
+      "detail": "Arsenal's 4 is the fewest in the league phase. The next best is 5. Real Madrid have scored 18, which is 3.6 per game, and have not kept a clean sheet.",
+      "source": "ESPN"
+    },
+    {
+      "value": "W3 D1",
+      "label": "Arsenal in four UEFA meetings",
+      "detail": "Real Madrid have 0 wins. Arsenal won both knockout ties: 2005/06 round of 16 (1-0 away, 0-0 at home) and 2024/25 quarter-finals (3-0 at home on Apr 8, 2025; 2-1 away on Apr 16, 2025).",
+      "source": "UEFA.com"
+    },
+    {
+      "value": "76",
+      "label": "Mbappé Champions League goals",
+      "detail": "One more equals Lionel Messi's 77 before turning 28. He turns 28 on Dec 20, so this is his last Champions League match aged 27. He is in Real Madrid's traveling squad after muscle discomfort.",
+      "source": "UEFA.com"
+    },
+    {
+      "value": "43%",
+      "label": "Opta: Arsenal win",
+      "detail": "Real Madrid win 32.7%. The draw is the remainder, about 24.3%. A model estimate, not betting advice.",
+      "source": "Opta Analyst"
+    }
+  ],
+  "sections": [
+    {
+      "id": "streak",
+      "heading": "Five draws, one perfect record",
+      "paragraphs": [
+        "Arsenal have drawn their last five games in all competitions: at Newcastle 2-2 on Nov 21, Dortmund 1-1 in the Champions League on Nov 24, Man City 2-2 on Nov 29, at Brentford 1-1 on Dec 2, and at Tottenham 1-1 on Dec 6.",
+        "Real Madrid are the only remaining team with a perfect Champions League record. After Matchday 5 they are 1st, 5-0-0, on 15 points. They have scored 18 goals, 3.6 per game, and they have conceded in all five (1, 3, 1, 2, 1) without a clean sheet."
+      ]
+    },
+    {
+      "id": "table",
+      "heading": "League phase after Matchday 5",
+      "paragraphs": [
+        "Arsenal are 7th on 11 points, W3 D2 L0, with 9 scored and 4 conceded. Those 4 goals against are the fewest of all 36 teams. The next-best total is 5."
+      ],
+      "table": {
+        "caption": "Champions League league phase after Matchday 5. Source: ESPN.",
+        "columns": ["Club", "Pos", "Record", "GF", "GA", "Pts"],
+        "rows": [
+          ["Real Madrid", "1", "5-0-0", "18", "8", "15"],
+          ["Arsenal", "7", "3-2-0", "9", "4", "11"]
+        ],
+        "highlight": ["Real Madrid", "Arsenal"]
+      }
+    },
+    {
+      "id": "h2h",
+      "heading": "Head to head",
+      "paragraphs": [
+        "The clubs have met four times in UEFA competition, all Champions League knockout ties. Arsenal have 3 wins and 1 draw. Real Madrid have 0 wins. Arsenal won both ties: the 2005/06 round of 16, 1-0 away and 0-0 at home, and the 2024/25 quarter-finals, 3-0 at home on Apr 8, 2025, and 2-1 away on Apr 16, 2025."
+      ]
+    },
+    {
+      "id": "news",
+      "heading": "Mbappé and the teamsheets",
+      "paragraphs": [
+        "Kylian Mbappé has 76 Champions League goals. One more equals Lionel Messi's record of 77 before turning 28. Two would give him the record outright. He turns 28 on Dec 20, so Wednesday is his last Champions League match aged 27.",
+        "He had muscular discomfort in his left leg and played 19 minutes off the bench against Athletic on Dec 6. By Dec 8 he was in Real Madrid's traveling squad. Team news can change before kickoff."
+      ],
+      "list": [
+        "Arsenal out: Bukayo Saka (quadriceps) and Martín Zubimendi (hamstring). Arteta said Zubimendi is \"not fit enough to be involved.\"",
+        "Real Madrid out: Rodrygo (knee) and Raúl Asencio (leg)."
+      ]
+    },
+    {
+      "id": "model",
+      "heading": "What the model says",
+      "paragraphs": [
+        "The Opta supercomputer gives Arsenal a 43% win probability and Real Madrid 32.7%. The draw is the remainder, about 24.3%. Those are model estimates, not betting advice."
+      ]
+    }
+  ],
+  "photoCredits": [
+    "Kylian Mbappé photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg)",
+    "Bukayo Saka photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Ghana_23_June_2026-057_(cropped).jpg)"
+  ],
+  "sources": [
+    {
+      "publisher": "ESPN",
+      "title": "UEFA Champions League scoreboard for Dec 9, 2026",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=20261209"
+    },
+    {
+      "publisher": "ESPN",
+      "title": "UEFA Champions League standings after Matchday 5",
+      "url": "https://site.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings"
+    },
+    {
+      "publisher": "ESPN",
+      "title": "Arsenal and Real Madrid season schedules and results"
+    },
+    {
+      "publisher": "UEFA.com",
+      "title": "Champions League Matchday 6: Key stats and what to look out for in every game",
+      "date": "Dec 7, 2026"
+    },
+    {
+      "publisher": "UEFA.com",
+      "title": "Champions League predicted line-ups: Matchday 6 team news",
+      "date": "Dec 8, 2026",
+      "url": "https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/"
+    },
+    {
+      "publisher": "Opta Analyst",
+      "title": "UEFA Champions League Match Predictions: The Opta Supercomputer's Picks",
+      "date": "Dec 7, 2026",
+      "url": "https://theanalyst.com/articles/uefa-champions-league-match-predictions-2026-27"
+    },
+    {
+      "publisher": "Arsenal.com",
+      "title": "Injury update: Who will be fit to face Spurs?",
+      "date": "Dec 4, 2026",
+      "url": "https://www.arsenal.com/news/injury-update-who-will-be-fit-to-face-spurs-agNiu2S4AQKa"
+    },
+    {
+      "publisher": "Arsenal.com",
+      "title": "Every word from Arteta's pre-Real Madrid presser",
+      "date": "Dec 8, 2026",
+      "url": "https://www.arsenal.com/news/every-word-from-artetas-pre-real-madrid-presser-aTswt2f9vhKT"
+    },
+    {
+      "publisher": "Goal.com",
+      "title": "What about Mbappé? Mourinho names Real Madrid's official squad for Arsenal clash",
+      "date": "Dec 8, 2026",
+      "url": "https://www.goal.com/en/news/what-about-mbappe-mourinho-names-official-real-madrid-squad-for-arsenal-clash/blt2ba34ce4d4687d86"
+    },
+    {
+      "publisher": "ESPN",
+      "title": "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+      "date": "Dec 8, 2026",
+      "url": "https://www.espn.com/soccer/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal"
+    },
+    {
+      "publisher": "Wikipedia",
+      "title": "2026-27 UEFA Champions League league phase"
+    },
+    {
+      "publisher": "Sports Mole",
+      "title": "Arsenal injury, suspension list and return dates vs. Real Madrid"
+    },
+    {
+      "publisher": "RotoWire",
+      "title": "Arsenal vs Real Madrid Prediction, Predicted Lineups & Team News",
+      "date": "Dec 7, 2026"
+    }
+  ]
+}

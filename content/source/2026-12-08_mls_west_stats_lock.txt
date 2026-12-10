@@ -1,0 +1,53 @@
+STATS LOCK — St. Louis CITY SC at Vancouver Whitecaps FC — MLS Western Conference Final (Audi 2026 MLS Cup Playoffs)
+Locked: Tue Dec 8, 2026 (PT). Every value below was read from the cited source on Dec 7-8, 2026 (files saved in sources/).
+Rule: only values in this file may appear in the script, graphics, thumbnail, title or description.
+
+KICKOFF (verified, three sources agree)
+- Sat Dec 12, 2026, 9:00 PM ET = 6:00 PM PT (PST, UTC-8) = 02:00 UTC Dec 13. BC Place, Vancouver. Apple TV. [S1][S2][S3]
+- DISCREPANCY: the Whitecaps' own release [S4] says "Saturday, December 12 at 7 p.m. PCT". "PCT" there is NOT Pacific Time (9 PM ET is 6 PM PT). Official MLS time converted to PT is used: 6:00 PM PT. Re-check before upload in case the club corrects it.
+
+SOURCES
+[S1] MLS, "MLS Announces Schedule for Audi 2026 MLS Cup Playoffs Conference Finals" (Dec 6, 2026): "visit ... Vancouver ... at BC Place (9:00 p.m. ET, Apple TV)"  (saved: sources/mls_conf_finals_schedule.html)
+     https://www.mlssoccer.com/news/mls-announces-schedule-for-audi-2026-mls-cup-playoffs-conference-finals
+[S2] ESPN site API, MLS scoreboard 2026-12-12: "St. Louis CITY SC at Vancouver Whitecaps", 2026-12-13T02:00Z, BC Place  (saved: sources/espn_mls_scoreboard_20261212.json)
+[S3] MLSsoccer.com, "Vancouver Whitecaps vs. St. Louis CITY: 5 biggest storylines for Western Conference Final" (Justin Ruderman, Dec 7, 2026; "9 pm ET | Apple TV")  (saved: sources/mls_west_storylines.txt)
+     https://www.mlssoccer.com/news/vancouver-whitecaps-vs-st-louis-city-5-biggest-storylines-for-western-conference-final
+[S4] Vancouver Whitecaps FC (official), "Whitecaps FC to host Western Conference Final on Saturday, December 12 at 7 p.m. PCT"  (saved: sources/whitecaps_wcf.txt)
+     https://www.whitecapsfc.com/news/vwfc-western-conference-final-december-12
+[S5] ESPN site API, MLS standings (W-D-L, pts, GF, GA)  (saved: sources/espn_mls_standings.json)
+[S6] MLSsoccer.com, Player Availability Report, "UPDATED THROUGH: Conference Semifinals"  (saved: sources/mls_availability.html)
+     https://www.mlssoccer.com/league-reports/player-availability-report/
+[S7] Oddsboard (third party)  (saved: sources/oddsboard_west.html)  -- NOT used for any number.
+
+HOOK / SERIES [S4]
+- 2026 meetings: "a 3-1 win for St. Louis at BC Place on September 5, and an intense 0-0 draw at Energizer Park on October 14." So the LAST meeting was the 0-0 draw; the 3-1 is the last meeting at BC Place.
+- First-ever meeting in the MLS Cup Playoffs. All-time MLS series 4W-2L-2D in favour of Vancouver.
+
+TABLE [S5]
+- Vancouver: 1st in the West, 19-7-8 (W-D-L), 64 pts, GF 74 (most in the West), GA 34 (fewest in the West), goal difference +40 (best in the West).
+- St. Louis: 3rd in the West, 15-9-10, 54 pts, GF 59, GA 48 (+11).
+
+ST. LOUIS [S3]
+- "recording an MLS-record 21-game unbeaten streak across all competitions" and won the 2026 US Open Cup (beat Columbus on penalties) "less than two months ago". First-ever Western Conference Final in club history [S1]; a win would be their first-ever trip to MLS Cup [S3].
+- Rafael Navarro (club-record $12M trade from Colorado): "9g/4a in just 12 regular-season matches" for St. Louis; one assist in four playoff games. (Description only.)
+- Carlo Holse "out injured"; the attack has leaned on Alex Matan and Simon Becher. [S3]
+
+VANCOUVER [S3][S4]
+- Conference Semifinal: 4-2 win over San Jose at BC Place on Sunday (Dec 6) [S4]. Thomas Müller scored twice ("opened the scoring ... completing his brace"), sparking a second-half comeback [S3]. Ryan Gauld 1 goal + 3 assists [S3].
+- Vancouver are top seed: "will host this year's final if they beat St. Louis" [S3]; "Should the 'Caps win, they would host MLS Cup at BC Place for the first time in club history." [S4]
+
+TEAM NEWS [S6] (report is UPDATED THROUGH the Conference Semifinals; confirm the post-semifinal update before upload)
+- St. Louis OUT: Carlo Holse (knee), Celio Pompeau (knee). QUESTIONABLE: Alex Matan (abdomen).
+- Vancouver OUT: Kenji Cabrera (foot), Rayan Elloumi (foot), Belal Halbouni (illness), Oliver Larraz (groin).
+
+STAKES
+- Winner plays MLS Cup on Fri Dec 18 (primetime) against the East champion (New England or Charlotte). [S3]
+
+PREDICTION
+- None used. No public model/probability could be verified for this match. The Short ends with a comment prompt.
+
+EXCLUDED (could not verify / conflicting)
+- Predicted lineups / formation graphic: no sourced full XI yet. No formation card for this Short; add once lineups are official.
+- Oddsboard probabilities / betting lines: third-party, not used.
+- Whitecaps' "7 p.m. PCT" kickoff label: inconsistent with MLS official ET time; not used.
+- ESPN conference rank vs MLS seeds agree (VAN 1, STL 3).

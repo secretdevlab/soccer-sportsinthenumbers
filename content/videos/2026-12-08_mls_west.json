@@ -1,0 +1,136 @@
+{
+  "kicker": "MLS Western Conference Final",
+  "summary": "St. Louis won 3-1 at BC Place in September. The Western Conference Final winner plays MLS Cup on Dec 18.",
+  "when": "Sat Dec 12 · 6:00 PM PT",
+  "kickoff": "Sat Dec 12, 2026, 6:00 PM PT (9:00 PM ET)",
+  "venue": "BC Place, Vancouver",
+  "watch": "Apple TV",
+  "lockedNote": "Key numbers locked Dec 8, 2026. The MLS availability report is updated through the conference semifinals. Team news can change before kickoff.",
+  "signoff": "Who's going to MLS Cup? Drop your score prediction in the comments.",
+  "stats": [
+    {
+      "value": "3-1",
+      "label": "St. Louis at BC Place, Sept 5",
+      "detail": "The other 2026 meeting was 0-0 at Energizer Park on Oct 14. This is the first meeting in the MLS Cup Playoffs. All-time, Vancouver lead 4 wins, 2 losses, 2 draws.",
+      "source": "Vancouver Whitecaps FC"
+    },
+    {
+      "value": "+40",
+      "label": "Vancouver goal difference, best in the West",
+      "detail": "1st in the West: 19-7-8, 64 points, 74 scored (most in the West), 34 conceded (fewest in the West).",
+      "source": "ESPN"
+    },
+    {
+      "value": "21",
+      "label": "Games unbeaten, an MLS record",
+      "detail": "St. Louis put together a 21-game unbeaten streak across all competitions and won the 2026 U.S. Open Cup, beating Columbus on penalties. This is their first conference final. A win is their first MLS Cup.",
+      "source": "MLSsoccer.com"
+    },
+    {
+      "value": "4-2",
+      "label": "Vancouver over San Jose",
+      "detail": "The conference semifinal at BC Place on Dec 6. Thomas Müller scored twice. Ryan Gauld had 1 goal and 3 assists.",
+      "source": "MLSsoccer.com"
+    },
+    {
+      "value": "9 + 4",
+      "label": "Navarro in 12 regular-season games",
+      "detail": "Rafael Navarro arrived in a club-record $12M trade from Colorado. He has one assist in four playoff games. Carlo Holse is out injured, and the attack has leaned on Alex Matan and Simon Becher.",
+      "source": "MLSsoccer.com"
+    },
+    {
+      "value": "54",
+      "label": "St. Louis points, 3rd in the West",
+      "detail": "15-9-10, 59 scored, 48 conceded, goal difference +11. If Vancouver win, they host MLS Cup at BC Place on Fri Dec 18 for the first time in club history.",
+      "source": "ESPN"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hook",
+      "heading": "A 3-1, then a first playoff meeting",
+      "paragraphs": [
+        "St. Louis CITY SC at Vancouver Whitecaps FC is the Western Conference Final. Kickoff is Sat Dec 12, 2026, at 6:00 PM PT (9:00 PM ET) at BC Place, on Apple TV.",
+        "They have already met twice in 2026: a 3-1 win for St. Louis at BC Place on Sept 5, and a 0-0 draw at Energizer Park on Oct 14. The last meeting was the draw. The 3-1 is the last meeting at BC Place. This is the first time the series has been played in the MLS Cup Playoffs.",
+        "All-time in MLS, the series is 4 wins, 2 losses, and 2 draws in favour of Vancouver."
+      ]
+    },
+    {
+      "id": "table",
+      "heading": "The West, by the table",
+      "paragraphs": [
+        "Vancouver finished 1st in the West on 64 points, 19-7-8. They scored 74, the most in the West, conceded 34, the fewest in the West, and their +40 goal difference is the best in the conference.",
+        "St. Louis finished 3rd on 54 points, 15-9-10, with 59 scored, 48 conceded, and a goal difference of +11."
+      ],
+      "table": {
+        "caption": "MLS Western Conference regular season. Source: ESPN standings.",
+        "columns": ["Club", "West", "W-D-L", "GF", "GA", "GD", "Pts"],
+        "rows": [
+          ["Vancouver", "1st", "19-7-8", "74", "34", "+40", "64"],
+          ["St. Louis", "3rd", "15-9-10", "59", "48", "+11", "54"]
+        ],
+        "highlight": ["Vancouver", "St. Louis"]
+      }
+    },
+    {
+      "id": "sides",
+      "heading": "How each side arrived",
+      "paragraphs": [
+        "St. Louis recorded an MLS-record 21-game unbeaten streak across all competitions and won the 2026 U.S. Open Cup, beating Columbus on penalties less than two months ago. This is the first Western Conference Final in club history. A win would be their first trip to MLS Cup.",
+        "Rafael Navarro came from Colorado in a club-record $12M trade. He has 9 goals and 4 assists in 12 regular-season matches for St. Louis, and one assist in four playoff games. Carlo Holse is out injured. The attack has leaned on Alex Matan and Simon Becher.",
+        "Vancouver beat San Jose 4-2 at BC Place on Dec 6. Thomas Müller scored twice, opening the scoring and completing his brace in a second-half comeback. Ryan Gauld had 1 goal and 3 assists."
+      ]
+    },
+    {
+      "id": "news",
+      "heading": "Who is out",
+      "paragraphs": [
+        "The MLS player availability report is updated through the conference semifinals. Team news can change before kickoff."
+      ],
+      "list": [
+        "St. Louis out: Carlo Holse (knee), Celio Pompeau (knee). Questionable: Alex Matan (abdomen).",
+        "Vancouver out: Kenji Cabrera (foot), Rayan Elloumi (foot), Belal Halbouni (illness), Oliver Larraz (groin)."
+      ]
+    },
+    {
+      "id": "stakes",
+      "heading": "Who hosts MLS Cup",
+      "paragraphs": [
+        "The winner plays MLS Cup on Fri Dec 18, in primetime, against the East champion, New England or Charlotte.",
+        "Vancouver are the top seed in the West. If they beat St. Louis they host MLS Cup at BC Place, the first time they would host the final in club history."
+      ]
+    }
+  ],
+  "photoCredits": [
+    "Thomas Müller photo: Werner100359, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_19.jpg)",
+    "Ryan Gauld headshot: ESPN"
+  ],
+  "sources": [
+    {
+      "publisher": "MLSsoccer.com",
+      "title": "MLS Announces Schedule for Audi 2026 MLS Cup Playoffs Conference Finals",
+      "date": "Dec 6, 2026",
+      "url": "https://www.mlssoccer.com/news/mls-announces-schedule-for-audi-2026-mls-cup-playoffs-conference-finals"
+    },
+    {
+      "publisher": "MLSsoccer.com",
+      "title": "Vancouver Whitecaps vs. St. Louis CITY: 5 biggest storylines for Western Conference Final",
+      "date": "Dec 7, 2026",
+      "url": "https://www.mlssoccer.com/news/vancouver-whitecaps-vs-st-louis-city-5-biggest-storylines-for-western-conference-final"
+    },
+    {
+      "publisher": "Vancouver Whitecaps FC",
+      "title": "Whitecaps FC to host the Western Conference Final on Saturday, December 12",
+      "url": "https://www.whitecapsfc.com/news/vwfc-western-conference-final-december-12"
+    },
+    {
+      "publisher": "MLSsoccer.com",
+      "title": "Player Availability Report, updated through the conference semifinals",
+      "url": "https://www.mlssoccer.com/league-reports/player-availability-report/"
+    },
+    {
+      "publisher": "ESPN",
+      "title": "MLS standings and the Dec 12, 2026 scoreboard"
+    }
+  ]
+}
