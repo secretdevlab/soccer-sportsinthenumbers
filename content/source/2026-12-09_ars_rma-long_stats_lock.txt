@@ -1,0 +1,98 @@
+STATS LOCK — LONG VIDEO — Arsenal vs Real Madrid preview — UEFA Champions League league phase, Matchday 6
+Locked: Tue Dec 8, 2026, ~9 PM PT. EXTENDS the Short's lock: /workspace/soccer-yt/daily/2026-12-08_ars_rma/stats_lock.txt (everything in it still applies; copy of its sources in sources/short_sources/).
+Rule: only values in this file (and the Short's lock) may appear in the script, captions, graphics, title, description or thumbnail. Script = tools/segs_src.py.
+
+KICKOFF
+- Wed Dec 9, 2026, 20:00 UTC = 12:00 PM PT = 3:00 PM ET (derived, EST = UTC-5) = 9:00 PM CET (Madrid). Emirates Stadium, London. [S1][S2][Short lock]
+
+NEW SOURCES (saved in sources/)
+[O]  Opta Analyst, "Arsenal vs Real Madrid Prediction: UEFA Champions League Preview", Harry Carr, Dec 8, 2026  (sources/webfetch_opta_preview_1208.txt; curl 403)
+     https://theanalyst.com/articles/arsenal-vs-real-madrid-prediction-uefa-champions-league-preview-12-2026
+[OP] Opta Analyst, "UEFA Champions League Match Predictions: The Opta Supercomputer's Picks" (MD6)  (short_sources/opta_ucl_predictions_webfetch.txt)
+     https://theanalyst.com/articles/uefa-champions-league-match-predictions-2026-27
+[SI] Sports Illustrated, "Arsenal vs. Real Madrid Predictions: Unbeaten Giants Collide As Qualification Looms", Andrew Headspeath, Dec 8, 2026 (sources/si_preview_1208.txt)
+     https://www.si.com/soccer/arsenal-vs-real-madrid-predictions-champions-league-12-8-26
+[U6] UEFA.com, "Champions League starting and predicted line-ups: Matchday 6 team news", Dec 8, 2026 (sources/webfetch_uefa_lineups_md6.txt)
+     https://www.uefa.com/uefachampionsleague/news/02ac-223fe667cad3-596597a381b6-1000--champions-league-predicted-line-ups-matchday-6-team-news-/
+[RMS] realmadrid.com, "Real Madrid squad list against Arsenal", Dec 8, 2026 (sources/rma_squad_1208.txt)
+     https://www.realmadrid.com/en-US/news/football/first-team/squad-call/convocatoria-del-real-madrid-frente-al-arsenal-08-12-2026
+[RMP] realmadrid.com, "Mourinho: 'It's a decisive match for us'", Dec 8, 2026 (sources/rma_mourinho_presser_1208.txt)
+     https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-08-12-2026
+[E]  ESPN, "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal", Alex Kirkland, Dec 8, 2026 (sources/webfetch_espn_mourinho_1208.txt)
+     https://www.espn.com/soccer/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal
+[AS] AS USA, "Real Madrid injury news: Latest updates on Mbappé, Rüdiger, Endrick and Konaté ahead of Arsenal game", Dec 8, 2026 (sources/as_rma_injuries_1208.txt)
+     https://en.as.com/soccer/real-madrid-injury-news-latest-updates-on-mbappe-rudiger-endrick-and-konate-ahead-of-arsenal-game-f202612-n/
+[S2] UEFA.com MD6 stat pack (Dec 7)   [S4] ESPN UCL standings   [S5] ESPN club schedules   [S8] Sports Mole preview   [S10] Arsenal.com Arteta presser   [W] Wikipedia 2026-27 UCL league phase  (all in short_sources/)
+[EPL] ESPN Premier League standings (short_sources/espn_epl_standings.json)
+
+FORM PARADOX
+- Arsenal last 5 (all comps): at Newcastle 2-2 (Nov 21), Dortmund 1-1 (Nov 24, UCL, home), Man City 2-2 (Nov 29, home), at Brentford 1-1 (Dec 2), at Tottenham 1-1 (Dec 6). [S5]
+- Five straight draws = Arsenal's longest run of draws since September 1998. [O]
+- Five straight games without a clean sheet = first time since April and May 2025. [O]  (conceded in all 5 = consistent with [S5])
+- Came from behind in three of those five. [O]
+- Tottenham 1-1 Arsenal (Dec 6): Tottenham won xG 1.51 to 0.92; Gabriel (Magalhães) header equalised (Kudus scissor kick for Spurs); set piece. [O][S8: "Declan Rice to Gabriel Magalhaes set-piece combination"]
+- Arsenal UCL: at Napoli 1-0 (Sep 9), Lille 3-0 (Oct 13, H), at Bayern Munich 2-2 (Oct 21), at Slavia Prague 2-1 (Nov 4), Dortmund 1-1 (Nov 24, H). W3 D2 L0, GF 9, GA 4, 11 pts, 7th. [S5][S4]
+- GA 4 fewest of all 36 [S4][SI]; only three teams have faced fewer shots than Arsenal's 53. [SI]
+- GF 9 = fewest in the top nine (top-9 GF: PSG 22, Como 20, Real Madrid 18, Barcelona 18, Liverpool 17, Man City 14, Betis 10, Sporting 10, Arsenal 9). [S4][S8]
+- Real Madrid UCL: Inter 2-1 (Sep 8, H), at Roma 4-3 (Oct 14), RB Leipzig 4-1 (Oct 21, H), at AEK Athens 3-2 (Nov 4), PSV 5-1 (Nov 24, H). W5, GF 18, GA 8, 15 pts, 1st; conceded in all 5, no clean sheet. [S5][S4][S8]
+- 18/5 = 3.6 per game (derived). Only Como (20) and PSG (22) have scored more. [S4][SI]
+- Real Madrid have won nine points from losing positions, more than any other club through five matchdays. [O]
+- Arsenal unbeaten in 19 UCL games under Arteta when scoring first (W16 D3, excl. shootouts). [O]
+- Arsenal unbeaten in last 20 UCL games (W16 D4). [O][RMP Mourinho: "They've gone twenty matches without losing in Europe"]
+- "Real Madrid are the only remaining team with a perfect record" [OP][O]
+
+HEAD TO HEAD
+- 4 UEFA meetings, all UCL knockout: Arsenal W3 D1, Real 0 wins. 2005/06 R16: 1-0 away (Madrid), 0-0 home. 2024/25 QF: 3-0 home (Apr 8, 2025), 2-1 away (Apr 16, 2025). [S2]  Aggregate 2025 = 5-1 (derived).
+- Madrid have scored just one goal in the four meetings (0.25/game, their worst vs any team faced more than twice in major European competition). [O]
+- 2025: two Rice free-kicks in the 3-0; 2-1 at the Bernabéu with goals from Saka and Martinelli. [O]
+- Arsenal are the team Real Madrid have faced most often in European competition without ever winning. [OP]
+- If Arsenal avoid defeat, they become just the second team (after Lyon) unbeaten through their first five European Cup/UCL games vs Real Madrid. [O]
+- Mourinho vs Arsenal: 23 meetings, W12 D8 L3; all three defeats at the Emirates (Chelsea 2015, Man United 2017, Spurs 2021). [O]
+- Wednesday = Mourinho's 200th game in charge of Real Madrid; fifth Madrid coach to reach 200 (Muñoz 505, Ancelotti 353, Zidane 263, Del Bosque 248 have more). [O]
+- Arteta unbeaten in nine UCL matches vs Spanish clubs (W8 D1). [S2]
+
+STAKES
+- Format: 36 teams, eight matches each; top 8 straight to the round of 16; 9th-24th knockout phase play-offs; 25th-36th eliminated. [W]
+- Table after MD5 (rank, W-D-L, GF-GA, pts): 1 Real Madrid 5-0-0 18-8 15; 2 PSG 4-1-0 22-7 13; 3 Como 4-0-1 20-6 12; 4 Barcelona 4-0-1 18-7 12; 5 Liverpool 4-0-1 17-10 12; 6 Real Betis 4-0-1 10-6 12; 7 Arsenal 3-2-0 9-4 11; 8 Man City 3-1-1 14-9 10; 9 Sporting CP 3-1-1 10-6 10; 10 Dortmund 3-1-1 8-6 10. [S4]
+- MD6 is the 6th of 8 matchdays -> two matchdays left after this one (derived from [W]). A defeat "could" drop Arsenal out of the top 8 (11 pts; three teams on 10 directly below) – derived, stated as possibility only.
+- Real Madrid have the possibility to mathematically confirm their place in the top eight in this game. [OP]
+- Mourinho: "we are the ones with 15 out of 15 points and are in a privileged position to, for the first time since this format exists, avoid the playoff." [RMP]
+- Must-win for Arsenal "to stay in contention for top spot"; four points off Madrid's pace. [O]
+- Arsenal 1st in the Premier League, four points clear of Man City [S8][EPL: 1st, 31 pts]; Real Madrid eight points behind Barcelona in La Liga. [S8]
+
+TEAM NEWS (re-checked Tue Dec 8 ~8:40 PM PT; re-check again before upload)
+- Arsenal OUT: Saka (quad), Zubimendi (hamstring). Doubtful: none. [U6][S10 Arteta: "No, he's not fit enough to be involved."]
+- Real Madrid OUT: Raúl Asencio (leg), Rodrygo (knee). Doubtful: none. [U6]
+- Mbappé: muscular discomfort in left leg; 19 minutes off the bench vs Athletic (Dec 6) [S8][AS]; trained apart Monday, returned to full training Tuesday [E]; named in official squad [RMS]; Mourinho: "The feelings are positive, but when there are doubts, 24 hours are 24 hours." [E]; decision on matchday [E][RMP].
+- Konaté and Rüdiger named in the official squad list. [RMS] (Konaté back after calf/soleus issue [S8][AS])
+- UEFA predicted XIs [U6]: Arsenal: Raya; Timber, Konsa, Gabriel, Calafiori; Lewis-Skelly, Rice; Madueke, Ødegaard, Eze; Havertz. Real Madrid: Courtois; Valverde, Rüdiger, Huijsen, Cucurella; Tchouaméni, Camavinga; Arda Güler, Bellingham, Vinícius Júnior; Mbappé. (Predicted, not confirmed; labelled as such.)
+
+MBAPPE
+- 76 UCL goals; needs one to equal Messi's record of 77 UCL goals before turning 28; two = record outright; turns 28 on Dec 20 -> last UCL match aged 27. [S2]
+- Six UCL goals this season, joint-top with Sporting CP's Luis Suárez. [O][E]
+- 28 shots in five UCL appearances, no player has more; defending UCL Golden Boot holder. [SI]
+
+KEY BATTLES (underlying numbers: Opta via [O], shots via [SI]; no PPDA/possession source found -> not used)
+- Madrid: most goals following high turnovers in the UCL (5); 15% of high turnovers converted (5/35), tournament high; "may be a weapon they are able to exploit against Arsenal, who will have to take the initiative". [O]
+- Ødegaard: 5.1 open-play chances created per 90 in this UCL; best by any player (300+ mins) in a single campaign since Opta records began in 2003-04. [O]  Ødegaard was a Real Madrid player 2015-2021. [S2]
+- Mourinho: "I prefer him [Vinícius] in his natural position, which is the left wing." [RMP]
+- Mourinho: "We believed Camavinga was essential alongside Tchouameni to provide the strength and balance needed for the players up front..." [RMP]
+- Set pieces: Rice-to-Gabriel set piece saved Arsenal at Spurs [S8][O]; Rice two free kicks vs Madrid 2025 [O].
+- Cucurella: 1 win in 10 games vs Arsenal (L5) with Brighton and Chelsea. Bernardo Silva: won 18 of 25 vs Arsenal (L3) with Monaco and Man City. [S2]  Both in Madrid's squad [RMS].
+
+SUPERCOMPUTER
+- Opta preview [O] (10,000 simulations): Arsenal 43.6%, Real Madrid 32.1%, draw 24.3%.  (Earlier MD6 predictions page [OP]/SI table: 43% / 32.7% / 24.3% — the Short used those; the long uses the newer dedicated preview.)
+- Arsenal are still the Opta supercomputer's favourites to lift the trophy. [O]
+- PSG beat Arsenal in last season's final on penalties. [OP]
+- Unbeaten run: if Arsenal avoid defeat (21 games) = third-longest European Cup/UCL unbeaten streak, overtaking Ajax 20 (1996), behind Man City 26 (2024) and Man United 25 (2009). [O]
+
+PREDICTION
+- Real Madrid scored and conceded in all five UCL games [S5][S8]; both teams scored in each of Arsenal's last five (2-2,1-1,2-2,1-1,1-1) [S5][S8].
+- Sports Mole: Arsenal 1-1 Real Madrid [S8]. Sports Illustrated: Arsenal 1-1 Real Madrid [SI].
+- CHANNEL PICK (opinion, labelled as such, not betting advice): 1-1. Basis: goals-at-both-ends trend above + Opta 24.3% draw + two pundit picks.
+
+EXCLUDED / NOT USED
+- PPDA, possession, season xG totals: no accessible source (FBref 403; Opta/UEFA pages give none for these teams). Not used.
+- Opta preview says draws with "Bayern Munich and Borussia Dortmund" – matches ESPN (Bayern 2-2 away). OK but not needed.
+- Rüdiger training absence (AS, Dec 8 morning; club later said he rejoined) – not used beyond "named in squad".
+- Odds/betting lines – not used.

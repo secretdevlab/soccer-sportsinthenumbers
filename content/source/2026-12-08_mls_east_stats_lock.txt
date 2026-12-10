@@ -1,0 +1,56 @@
+STATS LOCK — Charlotte FC at New England Revolution — MLS Eastern Conference Final (Audi 2026 MLS Cup Playoffs)
+Locked: Tue Dec 8, 2026 (PT). Every value below was read from the cited source on Dec 7-8, 2026 (files saved in sources/).
+Rule: only values in this file may appear in the script, graphics, thumbnail, title or description.
+
+KICKOFF (verified, three sources agree)
+- Sat Dec 12, 2026, 6:30 PM ET = 3:30 PM PT (PST, UTC-8) = 23:30 UTC. Gillette Stadium, Foxborough, Mass. Apple TV. [S1][S2][S3]
+- Note: the Whitecaps' own release [S8] labels this match "4:30 p.m. PCT". That label is one hour off Pacific Time (6:30 ET = 3:30 PT). Official MLS ET time converted to PT is used.
+
+SOURCES
+[S1] MLS, "MLS Announces Schedule for Audi 2026 MLS Cup Playoffs Conference Finals" (Dec 6, 2026)  (saved: sources/mls_conf_finals_schedule.html)
+     https://www.mlssoccer.com/news/mls-announces-schedule-for-audi-2026-mls-cup-playoffs-conference-finals
+[S2] ESPN site API, MLS scoreboard 2026-12-12: "Charlotte FC at New England Revolution", 2026-12-12T23:30Z, Gillette Stadium  (saved: sources/espn_mls_scoreboard_20261212.json)
+[S3] MLSsoccer.com, "New England Revolution vs. Charlotte FC: 5 biggest storylines for Eastern Conference Final" (Cal Meachem, Dec 7, 2026; "6:30 pm ET | Apple TV")  (saved: sources/mls_east_storylines.txt)
+     https://www.mlssoccer.com/news/new-england-revolution-vs-charlotte-fc-5-biggest-storylines-for-eastern-conference-final
+[S4] New England Revolution (official), "MATCHDAY GUIDE | Revs vs. Charlotte FC (Audi 2026 MLS Cup Playoffs Eastern Conference Final)"  (saved: sources/revs_matchday_guide.txt)
+     https://www.revolutionsoccer.net/news/matchday-guide-revs-vs-charlotte-fc-audi-2026-mls-cup-playoffs-eastern-conference-final
+[S5] ESPN site API, MLS standings (W-D-L, pts, GF, GA)  (saved: sources/espn_mls_standings.json)
+[S6] MLSsoccer.com, Player Availability Report, "UPDATED THROUGH: Conference Semifinals"  (saved: sources/mls_availability.txt)
+     https://www.mlssoccer.com/league-reports/player-availability-report/
+[S7] Oddsboard (third party)  (saved: sources/oddsboard_east.html)  -- NOT used for any number.
+[S8] Vancouver Whitecaps FC (official release, shows both conference finals) https://www.whitecapsfc.com/news/vwfc-western-conference-final-december-12  -- time label only (see note above).
+
+HOOK
+- Charlotte "had never advanced past Round One of the Audi MLS Cup Playoffs before this campaign." [S3] -> 0 rounds won before 2026. This year they won Round One and the Conference Semifinal (3-1 home win over FC Cincinnati) [S4]; so 2 rounds won in 2026 (derived from [S3][S4]).
+- Charlotte have reached the furthest point in club history [S4]; first Eastern Conference Final in club history [S1].
+
+SERIES [S4]
+- Regular season: "The Revs and Charlotte split points ... each earning 1-0 victories as hosts" (Revs 1-0 at Gillette, May 2, 2026, Gil penalty; Charlotte 1-0 at Bank of America Stadium, May 23, 2026).
+- All-time series: Revs "owning a slight 6-4-0 edge" -> New England 6 wins, Charlotte 4 wins, 0 draws.
+
+TABLE [S5][S4]
+- New England: 3rd in the East, 18-4-12 (W-D-L), 58 pts, GF 55, GA 47.
+- Charlotte: 5th in the East, 15-9-10, 54 pts, GF 66, GA 51. (66 - 55 = 11 more goals, derived.)
+- Nashville SC finished 1st in the East (77 pts): "top of the East" is NOT claimed for anyone.
+
+PLAYERS [S3]
+- Carles Gil: "13g/13a regular season"; 89th-minute free kick eliminated Philadelphia in Round One; late penalty beat Columbus in the semifinal.
+- Allan Saint-Maximin (Charlotte): "4g/8a ... in around 1,300 minutes (all competitions)" since his summer arrival, incl. two playoff goals.
+- Goalkeepers: Matt Turner career-high 140 saves, 20 saves across four playoff matches; Kristijan Kahlina career mark 158 saves this year. (In the script "keepers" segment: Turner 20 saves in 4 playoff games; Kahlina career-high 158. The card also notes Turner 140 saves this season.)
+
+TEAM NEWS [S6] (report is UPDATED THROUGH the Conference Semifinals; confirm the post-semifinal update before upload)
+- Charlotte OUT: Nimfasha Berchimas (lower body), Archie Goodwin (lower body), Aron John (upper body), Tim Ream (lower body). QUESTIONABLE: Henry Kessler (lower body).
+- New England OUT: Leo Campana (lower body). QUESTIONABLE: Griffin Yow (lower body).
+
+STAKES [S1][S3][S4]
+- Winner is Eastern Conference champion and plays MLS Cup on Fri Dec 18 (primetime).
+- New England "still have a chance to host MLS Cup, should they win and St. Louis defeat Vancouver." [S3] (Vancouver, the No.1 West seed, host the final if they win the West.)
+- New England have reached MLS Cup five times (latest 2014) and never lifted the trophy. [S3] Ninth Conference Final appearance for NE, first fight for MLS Cup since 2020 [S4].
+
+PREDICTION
+- None used. No public model/probability could be verified for this match (Oddsboard [S7] is third-party and not cited). The Short ends with a comment prompt instead.
+
+EXCLUDED (could not verify / conflicting)
+- Predicted lineups / formation graphic: no sourced full XI exists for either club yet (only a partial third-party list). No formation card for this Short; add once lineups are official.
+- Oddsboard probabilities and betting lines: third-party, not used.
+- Whitecaps' "PCT" kickoff labels: wrong by one hour, not used.
