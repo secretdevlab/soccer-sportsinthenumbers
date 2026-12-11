@@ -1,0 +1,54 @@
+STATS LOCK - Chelsea at Manchester City, Premier League - preview Short
+Locked: Thu Dec 10, 2026, ~9:50 PM PT. Kickoff: Sat Dec 12, 2026, 9:30 AM PT (17:30 UTC / 5:30 PM GMT), Etihad Stadium.
+Source files in sources/. Every number/claim used in script, cards, captions, title, thumbnail, description is listed here.
+
+[MATCH]
+- Manchester City (home) vs Chelsea (away), Premier League, Sat Dec 12 2026 9:30 AM PT, Etihad Stadium.
+  src: ESPN summary event 401878742 (sources/espn_summary_401878742.json: 2026-12-12T17:30Z, venue Etihad Stadium); Standard preview "5.30pm GMT on Saturday, December 12 2026".
+
+[TABLE] src: ESPN EPL standings (sources/espn_epl_standings.json), ESPN summary records; ESPN preview excerpt; Sports Mole
+- Man City 2nd, 27 pts, 14 played, W8 D3 L3, 27 goals for, 17 against.
+- Chelsea 7th, 22 pts, 14 played, W7 D1 L6, 27 goals for, 24 against.
+- Both have scored 27 league goals (pointsFor 27 / 27).
+
+[FORM] src: ESPN summary lastFiveGames (sources/espn_summary_401878742.json)
+- Man City last 5 (all comps): Napoli 2-2 D, @Arsenal 2-2 D, Leeds 2-0 W, @Brentford 1-1 D, @Barcelona 1-2 L  => 1 win in last 5 (W1 D3 L1).
+- Chelsea last 5 (PL): @Sunderland L 0-1, Leeds L 1-4, @Nottingham Forest L 2-3, Crystal Palace W 2-1, Liverpool W 3-0 => beat Liverpool 3-0 last time out.
+
+[HEAD TO HEAD] src: ESPN summary seasonseries "MNC leads series 4-0-1"
+- Last 5 meetings: 2024-08-18 CHE 0-2 MNC; 2025-01-25 MNC 3-1 CHE; 2026-01-04 MNC 1-1 CHE; 2026-04-12 CHE 0-3 MNC; 2026-05-16 CHE 0-1 MNC.
+- City 4 wins, 1 draw, 0 losses. Goals: City 2+3+1+3+1 = 10, Chelsea 0+1+1+0+0 = 2.
+
+[PLAYERS] src: ESPN summary leaders (Premier League season)
+- Erling Haaland: 12 goals in 14 matches; 48 total shots (City leader in both).
+- Chelsea top scorers: Morgan Rogers 5 goals (14 matches), João Pedro 5 goals (6 matches).
+- Cole Palmer: Chelsea leader with 39 total shots; 3 assists (tied with Pedro Neto).
+
+[REUNION] src: The Standard preview, Dec 10 2026 (sources/standard_preview.txt)
+- "Enzo Maresca faces his former club for the first time since his January exit"; Maresca is City's manager ("Maresca's go-to man ... in the Italian's 4-2-3-1").
+- "a reunion for Enzo Fernandez after his record-breaking Deadline Day move in the summer transfer window"; he has started the last five games at No10 for City.
+- Chelsea manager: Xabi Alonso (ESPN preview excerpt; Sports Mole "Stick or twist for Alonso?").
+
+[TEAM NEWS] src: ESPN preview excerpt (sources/espn_preview_websearch_excerpt.txt); The Standard; Sports Mole Chelsea injury list Dec 9 (sources/sportsmole_chelsea_injuries.txt)
+- City: Mateo Kovačić DOUBT (ESPN: muscle injury; Standard: heel problem, limped off at Brentford).
+- Chelsea OUT: Reece James (knee), Maxence Lacroix (hamstring), Jorrel Hato (back per Sports Mole / knock per ESPN), Aaron Anselmino (thigh/knock).
+- João Pedro: Sports Mole "major doubt" (thigh), ESPN lists OUT (muscle) -> on screen and in narration: "DOUBT" / "major doubt" (the more cautious shared wording; both say he is unlikely).
+
+[PREDICTION / OPINION]
+- No model probabilities or betting odds are used in the video. The closing question is opinion only.
+
+[CTA] comment kind (last 2 logged CTAs were follow): "Who takes this match? Let us know in the comments."
+
+[THUMBNAIL / TITLE]
+- Hook "10-2": City outscored Chelsea 10-2 in the last 5 meetings (H2H above).
+- Title: "Man City Have Won 1 of Their Last 5. Can Chelsea Finally Beat Them?" -> form (1 win in last 5) + H2H (Chelsea 0 wins in last 5 meetings).
+
+[PHOTOS] Wikimedia Commons (free licence, real photos, licence checked by hitn/photos.py):
+- Erling Haaland - "Erling Haaland Morocco v Norway 7 June 2026-103.jpg", Bryan Berlin, CC BY-SA 4.0
+- Enzo Maresca - "Enzo Maresca 20042025 (2).jpg", Timmy96, CC0
+- Cole Palmer - "Cole Palmer 20042025 (1).jpg", Timmy96, CC0
+Crests: official crests, ESPN public team-logo CDN (assets/crests/extra/MNC.png, CHE.png).
+
+[HEADER]
+- "MATCHWEEK 15": every one of the 20 clubs has played 14 league games in ESPN standings (sources/espn_epl_standings.json, gamesPlayed = 14 for all), so this weekend's round is matchweek 15.
+- kickoff_utc 2026-12-12T17:30:00Z is metadata for the kickoff guard only (not on screen).

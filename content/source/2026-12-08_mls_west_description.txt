@@ -13,7 +13,7 @@ Sources: MLSsoccer.com (storylines, conference finals schedule, player availabil
 
 Who's going to MLS Cup? Drop your score prediction in the comments!
 
-Narration is AI-generated (synthetic voice, ElevenLabs). Graphics and stat cards are computer-generated; no match footage is used. Club crests are trademarks of their respective clubs, shown for identification only. Not affiliated with MLS, the Vancouver Whitecaps or St. Louis CITY SC. 
+Narration is AI-generated (synthetic voice, ElevenLabs). Graphics and stat cards are computer-generated; no match footage is used. Club crests are trademarks of their respective clubs, shown for identification only. Not affiliated with MLS, the Vancouver Whitecaps or St. Louis CITY SC.  Background music is AI-generated (ElevenLabs Music).
 
 Photo credits:
 Thomas Müller photo: Werner100359, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_19.jpg)

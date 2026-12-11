@@ -1,0 +1,145 @@
+{
+  "kicker": "Premier League · Matchweek 15",
+  "summary": "Man City have won 1 of their last 5. Chelsea beat Liverpool 3-0 last time out, but City are unbeaten in the last 5 meetings and have outscored Chelsea 10-2.",
+  "when": "Sat Dec 12 · 9:30 AM PT",
+  "kickoff": "Sat Dec 12, 2026, 9:30 AM PT (5:30 PM GMT)",
+  "venue": "Etihad Stadium, Manchester",
+  "lockedNote": "Key numbers locked Dec 10, 2026. Team news can change before kickoff.",
+  "signoff": "Who takes this match? Let us know in the comments.",
+  "stats": [
+    {
+      "value": "1",
+      "label": "Win in City's last 5",
+      "detail": "In all competitions: Napoli 2-2, at Arsenal 2-2, Leeds 2-0, at Brentford 1-1, and a 1-2 loss at Barcelona. That is W1 D3 L1.",
+      "source": "ESPN"
+    },
+    {
+      "value": "3-0",
+      "label": "Chelsea's win over Liverpool",
+      "detail": "Chelsea's last five Premier League games: at Sunderland 0-1, Leeds 1-4, at Nottingham Forest 2-3, Crystal Palace 2-1, and Liverpool 3-0.",
+      "source": "ESPN"
+    },
+    {
+      "value": "27",
+      "label": "League goals, both clubs",
+      "detail": "After 14 games, City are 2nd on 27 points, W8 D3 L3, with 27 scored and 17 conceded. Chelsea are 7th on 22 points, W7 D1 L6, with 27 scored and 24 conceded.",
+      "source": "ESPN"
+    },
+    {
+      "value": "10-2",
+      "label": "City's goals edge, last 5 meetings",
+      "detail": "City have 4 wins, 1 draw, and 0 losses. Chelsea have 0 wins in those five.",
+      "source": "ESPN"
+    },
+    {
+      "value": "12",
+      "label": "Haaland Premier League goals",
+      "detail": "Erling Haaland has 12 goals in 14 matches and 48 shots. Chelsea's top scorers, Morgan Rogers and João Pedro, have 5 each: Rogers in 14 matches, Pedro in 6. Cole Palmer leads Chelsea with 39 shots and has 3 assists.",
+      "source": "ESPN"
+    },
+    {
+      "value": "First",
+      "label": "Maresca meeting since January",
+      "detail": "Enzo Maresca faces Chelsea for the first time since his January exit. Enzo Fernández has started City's last five games at No. 10.",
+      "source": "The Standard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "form",
+      "heading": "One win in five, then a 3-0",
+      "paragraphs": [
+        "Chelsea at Manchester City is a Premier League match on Sat Dec 12, 2026, at 9:30 AM PT (5:30 PM GMT) at the Etihad Stadium. It is matchweek 15. All 20 clubs have played 14 league games.",
+        "Man City have 1 win in their last 5 in all competitions, W1 D3 L1, including a 1-2 loss at Barcelona. Chelsea beat Liverpool 3-0 in their last Premier League game."
+      ],
+      "list": [
+        "City, last 5, all competitions: Napoli 2-2, at Arsenal 2-2, Leeds 2-0, at Brentford 1-1, at Barcelona 1-2.",
+        "Chelsea, last 5, Premier League: at Sunderland 0-1, Leeds 1-4, at Nottingham Forest 2-3, Crystal Palace 2-1, Liverpool 3-0."
+      ]
+    },
+    {
+      "id": "table",
+      "heading": "The table after 14 games",
+      "paragraphs": [
+        "Man City are 2nd on 27 points, W8 D3 L3, with 27 scored and 17 conceded. Chelsea are 7th on 22 points, W7 D1 L6, with 27 scored and 24 conceded. Both clubs have scored 27 league goals."
+      ],
+      "table": {
+        "caption": "Premier League after 14 games. Source: ESPN standings.",
+        "columns": ["Club", "Pos", "W-D-L", "GF", "GA", "Pts"],
+        "rows": [
+          ["Man City", "2nd", "8-3-3", "27", "17", "27"],
+          ["Chelsea", "7th", "7-1-6", "27", "24", "22"]
+        ],
+        "highlight": ["Man City", "Chelsea"]
+      }
+    },
+    {
+      "id": "h2h",
+      "heading": "City are unbeaten in the last 5",
+      "paragraphs": [
+        "In the last 5 meetings City have 4 wins, 1 draw, and 0 losses. Chelsea have 0 wins. The scores were Chelsea 0-2 City, City 3-1 Chelsea, City 1-1 Chelsea, Chelsea 0-3 City, and Chelsea 0-1 City. City have outscored Chelsea 10-2."
+      ],
+      "table": {
+        "caption": "Last 5 meetings. Source: ESPN.",
+        "columns": ["Date", "Score"],
+        "rows": [
+          ["Aug 18, 2024", "Chelsea 0-2 City"],
+          ["Jan 25, 2025", "City 3-1 Chelsea"],
+          ["Jan 4, 2026", "City 1-1 Chelsea"],
+          ["Apr 12, 2026", "Chelsea 0-3 City"],
+          ["May 16, 2026", "Chelsea 0-1 City"]
+        ],
+        "highlight": []
+      }
+    },
+    {
+      "id": "players",
+      "heading": "Haaland, and Chelsea's shots",
+      "paragraphs": [
+        "Erling Haaland leads Manchester City with 12 Premier League goals in 14 matches and 48 shots.",
+        "Chelsea's top scorers are Morgan Rogers and João Pedro, with 5 goals each. Rogers has played 14 matches. João Pedro has played 6. Cole Palmer leads Chelsea with 39 shots and has 3 assists, tied with Pedro Neto."
+      ]
+    },
+    {
+      "id": "reunion",
+      "heading": "Maresca and Enzo Fernández",
+      "paragraphs": [
+        "Enzo Maresca faces his former club for the first time since his January exit. He is Manchester City's manager. Chelsea's manager is Xabi Alonso.",
+        "Enzo Fernández faces Chelsea after his Deadline Day move, and he has started City's last five games at No. 10."
+      ]
+    },
+    {
+      "id": "news",
+      "heading": "Who is a doubt",
+      "paragraphs": [
+        "Team news is as of Dec 10, 2026. It can change before kickoff. Sports Mole's Chelsea injury list is dated Dec 9, 2026."
+      ],
+      "list": [
+        "Manchester City: Mateo Kovačić is a doubt with a muscle injury. The Standard reported a heel problem after he limped off at Brentford.",
+        "Chelsea out: Reece James (knee), Maxence Lacroix (hamstring), Jorrel Hato (back, or a knock), Aaron Anselmino (thigh).",
+        "João Pedro is a major doubt with a thigh injury."
+      ]
+    }
+  ],
+  "photoCredits": [
+    "Erling Haaland photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Erling_Haaland_Morocco_v_Norway_7_June_2026-103.jpg)",
+    "Cole Palmer photo: Timmy96, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cole_Palmer_20042025_(1).jpg)",
+    "Enzo Maresca photo: Timmy96, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Enzo_Maresca_20042025_(2).jpg)"
+  ],
+  "sources": [
+    {
+      "publisher": "ESPN",
+      "title": "Premier League standings, schedules, match summary, team leaders, and team news"
+    },
+    {
+      "publisher": "The Standard",
+      "title": "Manchester City vs Chelsea preview",
+      "date": "Dec 10, 2026"
+    },
+    {
+      "publisher": "Sports Mole",
+      "title": "Chelsea injury list",
+      "date": "Dec 9, 2026"
+    }
+  ]
+}
