@@ -112,6 +112,10 @@ h1, h2, h3 {
 
 .nav a[aria-current="page"] { color: var(--highlight); }
 
+.nav a.nav-network { color: var(--highlight); }
+
+.nav a.nav-network:hover { color: var(--glow); }
+
 .header-rule {
   height: 3px;
   background: linear-gradient(90deg, transparent, var(--glow), var(--accent), transparent);
@@ -741,6 +745,27 @@ tr.is-highlight { background: rgba(0, 156, 251, 0.16); }
 }
 
 .footer-nav a:hover { color: var(--highlight); }
+
+.network-line {
+  margin-top: 1.15rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--line);
+}
+
+.network-line a {
+  color: var(--highlight);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.08rem;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.network-line a:hover {
+  color: var(--glow);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
 
 .disclosures {
   margin-top: 1.2rem;
