@@ -13,7 +13,7 @@ Sources: MLSsoccer.com (storylines, conference finals schedule, player availabil
 
 Who's going to MLS Cup? Drop your score prediction in the comments!
 
-Narration is AI-generated (synthetic voice, ElevenLabs). Graphics and stat cards are computer-generated; no match footage is used. Club crests are trademarks of their respective clubs, shown for identification only. Not affiliated with MLS, the New England Revolution or Charlotte FC. 
+Narration is AI-generated (synthetic voice, ElevenLabs). Graphics and stat cards are computer-generated; no match footage is used. Club crests are trademarks of their respective clubs, shown for identification only. Not affiliated with MLS, the New England Revolution or Charlotte FC.  Background music is AI-generated (ElevenLabs Music).
 
 Photo credits:
 Carles Gil photo: Bryan Berlin, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Carles_Gil_New_England_v_Orlando_19_September_2026-103.jpg)

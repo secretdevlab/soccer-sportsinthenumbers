@@ -92,7 +92,7 @@ Google Analytics 4 is on every page. The measurement ID lives in one place: `ana
 Clicks on YouTube and Subscribe links send a `youtube_click` event. The parameter is `youtube_target`:
 
 - `subscribe` on Subscribe links
-- the video key, such as `2026-12-08_ars_rma`, on a Watch on YouTube link
+- the video key, such as `2026-12-12_che_mci`, on a Watch on YouTube link
 - `channel` on the footer link to the channel home
 
 ## Deploy
