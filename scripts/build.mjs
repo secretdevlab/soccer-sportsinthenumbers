@@ -136,6 +136,18 @@ function externalLink({ href, className = "", youtubeTarget = "", html }) {
   return `<a${cls} href="${esc(href)}"${ga} rel="noopener noreferrer" target="_blank">${html}</a>`;
 }
 
+function assertNetworkUrl(url) {
+  if (typeof url !== "string" || !/^https:\/\/[a-z0-9.-]+(?:\/[^\s]*)?$/i.test(url)) {
+    throw new Error(`networkUrl must be an https URL, got ${url}`);
+  }
+}
+
+function networkLink(site, { className = "", placement, label = "", html }) {
+  const cls = className ? ` class="${className}"` : "";
+  const named = label ? ` aria-label="${esc(label)}" title="${esc(label)}"` : "";
+  return `<a${cls} href="${esc(site.networkUrl)}"${named} data-network-link="${esc(placement)}" rel="noopener noreferrer" target="_blank">${html}</a>`;
+}
+
 const playIcon = `<svg class="icon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>`;
 
 function renderTable(table) {
@@ -223,12 +235,22 @@ function gtagHead(measurementId) {
 function clickScript() {
   return `<script>
 document.addEventListener("click", function (event) {
-  var link = event.target.closest("[data-youtube-target]");
-  if (!link || typeof gtag !== "function") return;
-  gtag("event", "youtube_click", {
-    youtube_target: link.getAttribute("data-youtube-target"),
-    transport_type: "beacon"
-  });
+  if (typeof gtag !== "function") return;
+  var youtube = event.target.closest("[data-youtube-target]");
+  if (youtube) {
+    gtag("event", "youtube_click", {
+      youtube_target: youtube.getAttribute("data-youtube-target"),
+      transport_type: "beacon"
+    });
+  }
+  var network = event.target.closest("[data-network-link]");
+  if (network) {
+    gtag("event", "network_click", {
+      link_url: network.getAttribute("href"),
+      link_placement: network.getAttribute("data-network-link"),
+      transport_type: "beacon"
+    });
+  }
 });
 </script>`;
 }
@@ -280,6 +302,7 @@ ${jsonLd(json)}
     <nav class="nav" aria-label="Primary">
       <a href="/#breakdowns">Breakdowns</a>
       <a href="/about/"${aboutCurrent}>About</a>
+      ${networkLink(site, { className: "nav-network", placement: "header", label: `All sports at ${site.network}`, html: "All Sports" })}
       ${externalLink({ href: subscribe, className: "btn", youtubeTarget: "subscribe", html: `${playIcon} Subscribe` })}
     </nav>
   </div>
@@ -302,11 +325,14 @@ ${body}
       ${externalLink({ href: subscribe, youtubeTarget: "subscribe", html: "Subscribe" })}
     </nav>
   </div>
+  <div class="wrap network-line">
+    ${networkLink(site, { placement: "footer", html: `Part of the ${esc(site.network)} network` })}
+  </div>
   <div class="wrap disclosures">
     <p>${esc(site.disclosures.ai)}</p>
     <p>${esc(site.disclosures.independence)}</p>
     <p>Probabilities on this site are model estimates, not betting advice.</p>
-    <p>© ${new Date().getFullYear()} ${esc(site.name)}. Part of ${esc(site.network)}.</p>
+    <p>© ${new Date().getFullYear()} ${esc(site.name)}.</p>
   </div>
 </footer>
 ${clickScript()}
@@ -709,7 +735,32 @@ function writeText(file, contents) {
   fs.writeFileSync(file, contents);
 }
 
-function checkOutput(measurementId) {
+function checkNetworkLinks(html, site, file, errors) {
+  const rel = path.relative(dist, file);
+  const anchors = [...html.matchAll(/<a\b[^>]*>/g)]
+    .map((match) => match[0])
+    .filter((tag) => tag.includes(`href="${site.networkUrl}"`));
+  if (anchors.length < 2) {
+    errors.push(`${rel} needs a header and a footer link to ${site.networkUrl}`);
+  }
+  const placements = new Set();
+  for (const tag of anchors) {
+    if (!tag.includes('rel="noopener noreferrer"') || !tag.includes('target="_blank"')) {
+      errors.push(`${rel} network link is missing rel="noopener noreferrer" or target="_blank"`);
+    }
+    const placement = tag.match(/data-network-link="([^"]+)"/);
+    if (placement) placements.add(placement[1]);
+  }
+  if (!placements.has("header") || !placements.has("footer")) {
+    errors.push(`${rel} needs network links in the header and the footer`);
+  }
+  if (!html.includes(">All Sports<")) errors.push(`${rel} is missing the All Sports header link`);
+  if (!html.includes(`Part of the ${site.network} network`)) {
+    errors.push(`${rel} is missing the footer network credit`);
+  }
+}
+
+function checkOutput(site, measurementId) {
   const htmlFiles = [];
   function walk(dir) {
     for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -728,6 +779,7 @@ function checkOutput(measurementId) {
       errors.push(`${file} is missing Google Analytics`);
     }
     if (!html.includes('data-youtube-target="subscribe"')) errors.push(`${file} is missing a Subscribe tracking hook`);
+    checkNetworkLinks(html, site, file, errors);
     const ids = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((match) => match[1]));
     for (const match of html.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
       const raw = match[1];
@@ -766,6 +818,7 @@ function checkOutput(measurementId) {
 async function main() {
   const site = readJson(path.join(root, "site.config.json"));
   assertSafeTheme(site.theme);
+  assertNetworkUrl(site.networkUrl);
   const measurementId = site.analytics?.measurementId;
   if (!measurementId) throw new Error("site.config.json needs analytics.measurementId");
   assertMeasurementId(measurementId);
@@ -802,7 +855,7 @@ ${urls.map(([loc, lastmod]) => `  <url><loc>${site.url}${loc}</loc><lastmod>${la
   writeText(path.join(dist, "sitemap.xml"), sitemap);
   writeText(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
   writeText(path.join(dist, "CNAME"), `${site.domain}\n`);
-  const pages = checkOutput(measurementId);
+  const pages = checkOutput(site, measurementId);
   console.log(`Built ${pages} pages for ${site.domain}`);
 }
 
